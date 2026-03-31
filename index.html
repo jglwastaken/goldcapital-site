@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- STEP 6: SEO — Title with local keywords -->
+<title>Gold Capital Insurance — Miami, FL | Auto, Home, Life &amp; Business Insurance</title>
+<meta name="description" content="Gold Capital Insurance in Miami, FL. Compare rates from 20+ top carriers for auto, home, life, motorcycle, commercial, and boat insurance. Bilingual service — English &amp; Español. Call (305) 824-2264.">
+<link rel="canonical" href="https://goldcapitalinsurance.com/">
+
+<!-- STEP 6: Open Graph for social sharing -->
+<meta property="og:title" content="Gold Capital Insurance — Miami's Trusted Insurance Agency">
+<meta property="og:description" content="Compare rates from 20+ top carriers. Auto, Home, Life, Business &amp; more. Bilingual English/Español service in Miami, FL. Free quotes — call (305) 824-2264.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://goldcapitalinsurance.com/">
+<meta property="og:locale" content="en_US">
+
+<!-- STEP 6: LocalBusiness + InsuranceAgency Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "InsuranceAgency",
+  "name": "Gold Capital Insurance",
+  "description": "Full-lines independent insurance agency serving Miami and South Florida. Auto, motorcycle, home, life, commercial, general liability, and boat insurance.",
+  "url": "https://goldcapitalinsurance.com",
+  "telephone": "+13058242264",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6489 SW 8th St",
+    "addressLocality": "Miami",
+    "addressRegion": "FL",
+    "postalCode": "33144",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "09:00",
+    "closes": "18:00"
+  },
+  "sameAs": ["https://www.instagram.com/goldcapitalinsurance"],
+  "serviceArea": {
+    "@type": "State",
+    "name": "Florida"
+  },
+  "areaServed": "Miami, FL",
+  "knowsLanguage": ["English","Spanish"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Insurance Products",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Auto Insurance Miami"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Home Insurance Miami"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Life Insurance Miami"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Motorcycle Insurance Miami"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial Auto Insurance Miami"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "General Liability Insurance Miami"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Boat and Yacht Insurance Miami"}}
+    ]
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #C9A227;
+  --gold-light: #E8C04A;
+  --gold-dim: rgba(201,162,39,0.15);
+  --gold-border: rgba(201,162,39,0.3);
+  --bg: #080808;
+  --bg2: #0f0f0f;
+  --bg3: #141414;
+  --text: #ffffff;
+  --text-dim: rgba(255,255,255,0.55);
+  --text-faint: rgba(255,255,255,0.25);
+  --card: rgba(255,255,255,0.04);
+  --card-hover: rgba(255,255,255,0.07);
+  --radius: 14px;
+  --green: #25D366;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+
+/* ─── NAV ─── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 24px;
+  background:rgba(8,8,8,0.92);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(201,162,39,0.12);
+}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--gold) 0%,#8B6914 100%);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-size:14px;font-weight:800;
+  color:#000;letter-spacing:0.5px;flex-shrink:0;
+}
+.nav-brand{display:flex;flex-direction:column;line-height:1.1;}
+.nav-brand-name{font-size:13px;font-weight:700;color:#fff;letter-spacing:0.2px;}
+.nav-brand-sub{font-size:10px;color:var(--gold);font-weight:500;letter-spacing:0.3px;text-transform:uppercase;}
+.nav-right{display:flex;align-items:center;gap:8px;}
+.nav-cta{
+  display:flex;align-items:center;gap:8px;
+  background:var(--gold);color:#000;
+  padding:9px 18px;border-radius:8px;
+  font-size:13px;font-weight:700;text-decoration:none;
+  white-space:nowrap;letter-spacing:0.2px;
+  transition:background 0.2s,transform 0.2s;
+}
+.nav-cta:hover{background:var(--gold-light);transform:translateY(-1px);}
+.nav-phone{font-size:13px;font-weight:600;color:var(--text-dim);text-decoration:none;display:none;}
+@media(min-width:600px){.nav-phone{display:block;}.nav-phone:hover{color:var(--gold);}}
+
+/* ─── HERO ─── */
+/* STEP 1: Full viewport hero, mobile-first, strong value prop above the fold */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:100px 24px 80px;
+  position:relative;overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(201,162,39,0.13) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 40% at 80% 80%, rgba(201,162,39,0.06) 0%, transparent 60%),
+    var(--bg);
+}
+.hero-grid{
+  position:absolute;inset:0;z-index:0;
+  background-image:
+    linear-gradient(rgba(201,162,39,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,162,39,0.04) 1px, transparent 1px);
+  background-size:60px 60px;
+  mask-image:radial-gradient(ellipse 80% 60% at 50% 30%, black 0%, transparent 70%);
+}
+.hero-content{position:relative;z-index:1;max-width:720px;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--gold-dim);border:1px solid var(--gold-border);
+  padding:6px 14px;border-radius:20px;
+  font-size:11px;font-weight:600;color:var(--gold);
+  letter-spacing:0.5px;text-transform:uppercase;margin-bottom:20px;
+}
+.hero-badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite;flex-shrink:0;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.4;}}
+
+/* STEP 1: H1 directly addresses pain point — Florida insurance is expensive */
+h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(36px,8.5vw,70px);
+  font-weight:800;line-height:1.05;
+  letter-spacing:-0.5px;margin-bottom:18px;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(135deg,var(--gold-light) 0%,var(--gold) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.hero-sub{
+  font-size:clamp(15px,3.5vw,18px);color:var(--text-dim);
+  line-height:1.7;margin-bottom:32px;max-width:530px;margin-left:auto;margin-right:auto;
+}
+/* STEP 5: Multiple CTA pathways in hero — call + WhatsApp */
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;}
+.hero-note{font-size:12px;color:var(--text-faint);margin-bottom:36px;letter-spacing:0.2px;}
+
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--gold);color:#000;
+  padding:15px 30px;border-radius:10px;
+  font-size:15px;font-weight:700;text-decoration:none;
+  transition:all 0.2s;letter-spacing:0.2px;
+  box-shadow:0 4px 20px rgba(201,162,39,0.3);
+}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,162,39,0.45);}
+.btn-wa{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(37,211,102,0.12);color:var(--green);
+  padding:15px 28px;border-radius:10px;
+  border:1px solid rgba(37,211,102,0.3);
+  font-size:15px;font-weight:600;text-decoration:none;
+  transition:all 0.2s;
+}
+.btn-wa:hover{background:rgba(37,211,102,0.22);transform:translateY(-2px);}
+.btn-secondary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;color:var(--text);
+  padding:15px 28px;border-radius:10px;
+  border:1px solid rgba(255,255,255,0.2);
+  font-size:15px;font-weight:600;text-decoration:none;
+  transition:all 0.2s;
+}
+.btn-secondary:hover{background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.35);}
+
+/* STEP 2: Hero stats — specific numbers build credibility immediately */
+.hero-stats{
+  display:flex;align-items:stretch;justify-content:center;
+  flex-wrap:wrap;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:12px;
+  overflow:hidden;
+}
+.hero-stat{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:16px 20px;
+  border-right:1px solid rgba(255,255,255,0.07);
+  flex:1;min-width:80px;
+}
+.hero-stat:last-child{border-right:none;}
+.stat-num{font-size:24px;font-weight:800;color:var(--gold);line-height:1;}
+.stat-label{font-size:10px;color:var(--text-faint);font-weight:500;margin-top:5px;text-align:center;line-height:1.3;}
+
+/* ─── TAGLINE BAND ─── */
+.band{
+  background:linear-gradient(90deg,var(--gold) 0%,#8B6914 50%,var(--gold) 100%);
+  padding:16px 24px;text-align:center;
+}
+.band-text{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(14px,3vw,19px);font-weight:700;
+  color:#000;letter-spacing:0.3px;
+}
+
+/* ─── CARRIER STRIP ─── */
+/* STEP 2: Carrier logos build immediate trust and credibility */
+.carrier-strip{
+  background:var(--bg2);
+  border-bottom:1px solid rgba(255,255,255,0.05);
+  padding:18px 24px;
+}
+.carrier-strip-inner{
+  max-width:800px;margin:0 auto;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;
+}
+.carrier-strip-label{
+  font-size:10px;font-weight:600;color:var(--text-faint);
+  letter-spacing:1px;text-transform:uppercase;white-space:nowrap;margin-right:4px;
+}
+.carrier-pill{
+  background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);
+  border-radius:6px;padding:5px 11px;
+  font-size:11px;font-weight:600;color:var(--text-dim);
+  white-space:nowrap;
+}
+
+/* ─── SECTION BASE ─── */
+section{padding:72px 24px;max-width:800px;margin:0 auto;}
+.section-label{
+  font-size:10px;font-weight:700;color:var(--gold);
+  letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px;
+}
+.section-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(26px,5vw,40px);font-weight:700;
+  line-height:1.15;margin-bottom:14px;
+}
+.section-sub{font-size:15px;color:var(--text-dim);line-height:1.7;margin-bottom:48px;}
+
+/* ─── HOW IT WORKS ─── */
+/* STEP 4: Show the process — reduces anxiety about commitment */
+#how{background:var(--bg3);padding:64px 24px;border-top:1px solid rgba(255,255,255,0.05);border-bottom:1px solid rgba(255,255,255,0.05);}
+#how .inner{max-width:800px;margin:0 auto;}
+.steps-grid{display:grid;gap:16px;counter-reset:steps;}
+@media(min-width:600px){.steps-grid{grid-template-columns:repeat(3,1fr);}}
+.step-card{
+  background:var(--card);border:1px solid rgba(255,255,255,0.07);
+  border-radius:var(--radius);padding:32px 20px 24px;
+  text-align:center;position:relative;
+  counter-increment:steps;
+}
+.step-card::before{
+  content:counter(steps);
+  position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+  width:28px;height:28px;border-radius:50%;
+  background:var(--gold);color:#000;
+  font-size:13px;font-weight:800;line-height:28px;
+  text-align:center;
+}
+.step-icon{font-size:30px;margin-bottom:12px;}
+.step-title{font-size:15px;font-weight:700;margin-bottom:6px;}
+.step-desc{font-size:13px;color:var(--text-dim);line-height:1.65;}
+
+/* ─── SERVICES ─── */
+/* STEP 5: Every service card is a CTA link */
+#services{padding-top:56px;}
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+@media(min-width:520px){.services-grid{grid-template-columns:repeat(3,1fr);}}
+.service-card{
+  background:var(--card);
+  border:1px solid rgba(255,255,255,0.07);
+  border-radius:var(--radius);
+  padding:20px 16px;
+  text-align:center;
+  transition:all 0.25s;
+  text-decoration:none;
+  color:inherit;
+  display:block;
+}
+.service-card:hover{
+  background:var(--card-hover);
+  border-color:var(--gold-border);
+  transform:translateY(-3px);
+  box-shadow:0 8px 24px rgba(201,162,39,0.12);
+}
+.service-icon{
+  width:48px;height:48px;border-radius:12px;
+  background:var(--gold-dim);border:1px solid var(--gold-border);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 12px;font-size:22px;
+}
+.service-name{font-size:13px;font-weight:700;margin-bottom:4px;letter-spacing:0.1px;}
+.service-desc{font-size:11px;color:var(--text-dim);line-height:1.5;margin-bottom:10px;}
+.service-cta{font-size:11px;font-weight:700;color:var(--gold);letter-spacing:0.3px;}
+
+/* ─── TESTIMONIALS ─── */
+/* STEP 2: Social proof — reviews reduce buyer anxiety dramatically */
+#reviews{background:var(--bg2);padding:72px 24px;}
+#reviews .inner{max-width:800px;margin:0 auto;}
+.reviews-grid{display:grid;gap:16px;}
+@media(min-width:600px){.reviews-grid{grid-template-columns:repeat(3,1fr);}}
+.review-card{
+  background:var(--card);border:1px solid rgba(255,255,255,0.07);
+  border-radius:var(--radius);padding:24px;
+  display:flex;flex-direction:column;gap:12px;
+}
+.review-stars{color:var(--gold);font-size:15px;letter-spacing:2px;}
+.review-text{font-size:13px;color:rgba(255,255,255,0.8);line-height:1.7;font-style:italic;flex:1;}
+.review-author{
+  display:flex;align-items:center;gap:10px;
+  padding-top:12px;border-top:1px solid rgba(255,255,255,0.06);
+}
+.review-avatar{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--gold-dim);border:1px solid var(--gold-border);
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:800;color:var(--gold);flex-shrink:0;
+}
+.review-name{font-size:13px;font-weight:700;line-height:1.2;}
+.review-location{font-size:11px;color:var(--text-faint);}
+.reviews-footer{
+  text-align:center;margin-top:28px;
+  font-size:13px;color:var(--text-dim);
+}
+.reviews-footer a{color:var(--gold);text-decoration:none;font-weight:600;}
+
+/* ─── WHY US ─── */
+#why{background:var(--bg);padding:72px 24px;}
+#why .inner{max-width:800px;margin:0 auto;}
+.why-grid{display:grid;gap:16px;}
+@media(min-width:520px){.why-grid{grid-template-columns:repeat(2,1fr);}}
+.why-card{
+  display:flex;gap:16px;align-items:flex-start;
+  background:var(--card);border:1px solid rgba(255,255,255,0.07);
+  border-radius:var(--radius);padding:20px;
+  transition:border-color 0.2s;
+}
+.why-card:hover{border-color:var(--gold-border);}
+.why-icon{
+  width:40px;height:40px;flex-shrink:0;border-radius:10px;
+  background:var(--gold-dim);border:1px solid var(--gold-border);
+  display:flex;align-items:center;justify-content:center;font-size:18px;
+}
+.why-stat{font-size:22px;font-weight:800;color:var(--gold);display:block;margin-bottom:3px;line-height:1;}
+.why-text h3{font-size:14px;font-weight:700;margin-bottom:5px;}
+.why-text p{font-size:12px;color:var(--text-dim);line-height:1.65;}
+
+/* ─── LANGUAGE BAND ─── */
+/* STEP 3: Bilingual positioning is a key differentiator in Miami market */
+.lang-band{
+  background:linear-gradient(135deg,rgba(201,162,39,0.09) 0%,rgba(201,162,39,0.02) 100%);
+  border-top:1px solid rgba(201,162,39,0.15);
+  border-bottom:1px solid rgba(201,162,39,0.15);
+  padding:40px 24px;text-align:center;
+}
+.lang-flags{font-size:26px;margin-bottom:12px;letter-spacing:6px;}
+.lang-band h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(20px,4vw,28px);font-weight:700;margin-bottom:10px;
+}
+.lang-band p{font-size:14px;color:var(--text-dim);max-width:520px;margin:0 auto;line-height:1.75;}
+.lang-band strong{color:var(--gold);}
+
+/* ─── FAQ ─── */
+/* STEP 4: FAQ eliminates objections before they stop someone from calling */
+#faq{background:var(--bg3);padding:72px 24px;border-top:1px solid rgba(255,255,255,0.05);}
+#faq .inner{max-width:700px;margin:0 auto;}
+.faq-list{display:flex;flex-direction:column;gap:8px;}
+.faq-item{
+  background:var(--card);border:1px solid rgba(255,255,255,0.07);
+  border-radius:var(--radius);overflow:hidden;
+  transition:border-color 0.2s;
+}
+.faq-item[open]{border-color:var(--gold-border);}
+.faq-question{
+  padding:18px 20px;font-size:14px;font-weight:600;
+  cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  user-select:none;
+}
+.faq-question::-webkit-details-marker{display:none;}
+.faq-question::after{content:'＋';color:var(--gold);font-size:18px;flex-shrink:0;font-weight:300;}
+.faq-item[open] .faq-question::after{content:'−';}
+.faq-answer{
+  padding:0 20px 18px;font-size:13px;color:var(--text-dim);line-height:1.75;
+}
+
+/* ─── CONTACT ─── */
+#contact{background:var(--bg);padding:72px 24px;}
+#contact .inner{max-width:800px;margin:0 auto;}
+.contact-grid{display:grid;gap:16px;}
+@media(min-width:520px){.contact-grid{grid-template-columns:repeat(2,1fr);}}
+.contact-card{
+  background:var(--card);border:1px solid rgba(255,255,255,0.07);
+  border-radius:var(--radius);padding:24px;
+  display:flex;flex-direction:column;gap:6px;
+  transition:border-color 0.2s;
+}
+.contact-card:hover{border-color:var(--gold-border);}
+.contact-card-label{font-size:10px;font-weight:700;color:var(--gold);letter-spacing:1px;text-transform:uppercase;}
+.contact-card-value{font-size:18px;font-weight:700;}
+.contact-card-value a{color:inherit;text-decoration:none;}
+.contact-card-value a:hover{color:var(--gold);}
+.contact-card-sub{font-size:12px;color:var(--text-dim);}
+
+/* STEP 1 & 5: Final CTA block — urgency + multiple contact options */
+.cta-block{
+  margin-top:32px;
+  background:linear-gradient(135deg,rgba(201,162,39,0.13) 0%,rgba(201,162,39,0.04) 100%);
+  border:1px solid var(--gold-border);
+  border-radius:var(--radius);padding:40px 24px;
+  text-align:center;
+}
+.cta-block h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(22px,5vw,34px);font-weight:700;margin-bottom:8px;
+}
+.cta-block p{font-size:14px;color:var(--text-dim);margin-bottom:28px;line-height:1.7;max-width:480px;margin-left:auto;margin-right:auto;}
+.cta-phones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+.cta-phone{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--gold);color:#000;
+  padding:14px 26px;border-radius:10px;
+  font-size:16px;font-weight:700;text-decoration:none;
+  transition:all 0.2s;
+}
+.cta-phone:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,162,39,0.4);}
+.cta-phone-alt{
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;border:1px solid var(--gold-border);color:var(--gold);
+  padding:14px 26px;border-radius:10px;
+  font-size:16px;font-weight:700;text-decoration:none;
+  transition:all 0.2s;
+}
+.cta-phone-alt:hover{background:var(--gold-dim);transform:translateY(-2px);}
+.cta-wa{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(37,211,102,0.12);color:var(--green);
+  border:1px solid rgba(37,211,102,0.3);
+  padding:14px 26px;border-radius:10px;
+  font-size:15px;font-weight:700;text-decoration:none;
+  transition:all 0.2s;
+}
+.cta-wa:hover{background:rgba(37,211,102,0.22);transform:translateY(-2px);}
+
+/* ─── FLOATING WHATSAPP BUTTON ─── */
+/* STEP 5: Always-visible WhatsApp for mobile-first Miami audience */
+.float-wa{
+  position:fixed;bottom:84px;right:18px;z-index:99;
+  width:52px;height:52px;border-radius:50%;
+  background:var(--green);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,0.45);
+  text-decoration:none;
+  transition:transform 0.2s,box-shadow 0.2s;
+}
+.float-wa:hover{transform:scale(1.1);box-shadow:0 6px 30px rgba(37,211,102,0.65);}
+@media(min-width:700px){.float-wa{bottom:28px;}}
+
+/* ─── MOBILE STICKY BOTTOM CTA BAR ─── */
+/* STEP 5: Persistent mobile CTA — removes need to scroll back to call */
+.mobile-sticky{
+  position:fixed;bottom:0;left:0;right:0;z-index:98;
+  background:rgba(8,8,8,0.96);
+  border-top:1px solid rgba(201,162,39,0.2);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  padding:10px 14px;
+  display:flex;gap:10px;
+  transform:translateY(100%);
+  transition:transform 0.35s cubic-bezier(0.4,0,0.2,1);
+}
+.mobile-sticky.visible{transform:translateY(0);}
+@media(min-width:700px){.mobile-sticky{display:none;}}
+.mobile-call{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:7px;
+  background:var(--gold);color:#000;
+  padding:12px 16px;border-radius:10px;
+  font-size:14px;font-weight:700;text-decoration:none;
+}
+.mobile-wa{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  background:rgba(37,211,102,0.12);color:var(--green);
+  border:1px solid rgba(37,211,102,0.3);
+  padding:12px 16px;border-radius:10px;
+  font-size:14px;font-weight:700;text-decoration:none;
+  white-space:nowrap;
+}
+
+/* ─── FOOTER ─── */
+footer{
+  background:var(--bg2);
+  border-top:1px solid rgba(255,255,255,0.07);
+  padding:36px 24px 80px;text-align:center;
+}
+@media(min-width:700px){footer{padding-bottom:36px;}}
+.footer-logo{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:16px;text-decoration:none;}
+.footer-copy{font-size:12px;color:var(--text-faint);line-height:2;}
+.footer-copy a{color:var(--gold);text-decoration:none;}
+.footer-links{display:flex;gap:20px;justify-content:center;margin-bottom:16px;flex-wrap:wrap;}
+.footer-links a{font-size:12px;color:var(--text-dim);text-decoration:none;}
+.footer-links a:hover{color:var(--gold);}
+
+/* ─── SCROLL REVEAL ─── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease;}
+.reveal.visible{opacity:1;transform:none;}
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════
+     STEP 5: FLOATING WHATSAPP BUTTON
+     Always visible — critical for Miami's WhatsApp-first audience
+     ════════════════════════════════════ -->
+<a class="float-wa" href="https://wa.me/13057284771" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- ════════════════════════════════════
+     STEP 5: MOBILE STICKY BOTTOM BAR
+     Slides up after scrolling past hero — never lose a lead on mobile
+     ════════════════════════════════════ -->
+<div class="mobile-sticky" id="mobileStickyBar" aria-hidden="true">
+  <a class="mobile-call" href="tel:3058242264">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.79a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.22 6.22l1.27-.55a2 2 0 012.11.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    Free Quote
+  </a>
+  <a class="mobile-wa" href="https://wa.me/13057284771" target="_blank" rel="noopener">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<!-- ════════════════════════════════════
+     NAV — Phone visible + primary CTA
+     ════════════════════════════════════ -->
+<nav>
+  <a class="nav-logo" href="#" aria-label="Gold Capital Insurance home">
+    <div class="logo-mark">GC</div>
+    <div class="nav-brand">
+      <span class="nav-brand-name">Gold Capital</span>
+      <span class="nav-brand-sub">Insurance</span>
+    </div>
+  </a>
+  <div class="nav-right">
+    <a class="nav-phone" href="tel:3058242264">(305) 824-2264</a>
+    <a class="nav-cta" href="tel:3058242264">Get a Free Quote</a>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════
+     STEP 1: HERO — Strong value prop, pain-point headline
+     "Stop Overpaying" addresses Florida's notoriously high insurance costs
+     ════════════════════════════════════ -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Miami, Florida · Licensed Independent Insurance Agency
+    </div>
+
+    <!-- STEP 1: Headline speaks directly to visitor pain (Florida rates) and benefit (savings) -->
+    <h1>Better Coverage.<br><em>Lower Rates.</em><br>Right Here in Miami.</h1>
+
+    <!-- STEP 3: Sub-copy addresses real Florida insurance pain points -->
+    <p class="hero-sub">Florida insurance is complicated — and expensive. As an independent agency, we compare 20+ top carriers to find you the best coverage at a price that actually makes sense.</p>
+
+    <!-- STEP 5: Two CTAs — phone + WhatsApp (Miami is WhatsApp-first) -->
+    <div class="hero-btns">
+      <a class="btn-primary" href="tel:3058242264">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.79a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.22 6.22l1.27-.55a2 2 0 012.11.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Call for a Free Quote
+      </a>
+      <a class="btn-wa" href="https://wa.me/13057284771" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+
+    <!-- STEP 4: Reduce anxiety — zero commitment messaging -->
+    <p class="hero-note">Free · No obligation · No pressure · Quotes in minutes</p>
+
+    <!-- STEP 2: Immediate credibility stats below the fold break -->
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="stat-num">20+</span>
+        <span class="stat-label">Top Carriers<br>Compared</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-num">7</span>
+        <span class="stat-label">Lines of<br>Coverage</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-num">2</span>
+        <span class="stat-label">Languages<br>Spoken</span>
+      </div>
+      <div class="hero-stat">
+        <span class="stat-num">$0</span>
+        <span class="stat-label">Cost to Get<br>a Quote</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TAGLINE BAND -->
+<div class="band" role="complementary">
+  <p class="band-text">Protecting Miami Families &amp; Businesses — Auto · Life · Home · Commercial · Motorcycle · Boat</p>
+</div>
+
+<!-- ════════════════════════════════════
+     STEP 2: CARRIER STRIP
+     Specific carrier names = instant credibility over "multiple carriers"
+     ════════════════════════════════════ -->
+<div class="carrier-strip" role="complementary" aria-label="Insurance carriers we work with">
+  <div class="carrier-strip-inner">
+    <span class="carrier-strip-label">Access to top carriers including</span>
+    <span class="carrier-pill">Progressive</span>
+    <span class="carrier-pill">Bristol West</span>
+    <span class="carrier-pill">Travelers</span>
+    <span class="carrier-pill">National General</span>
+    <span class="carrier-pill">Gainsco</span>
+    <span class="carrier-pill">Dairyland</span>
+    <span class="carrier-pill">+ many more</span>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════
+     STEP 4: HOW IT WORKS
+     Showing the 3-step process removes fear of a complex sales process
+     ════════════════════════════════════ -->
+<div id="how">
+  <div class="inner">
+    <div class="section-label reveal">Simple Process</div>
+    <h2 class="section-title reveal">Get Covered in 3 Easy Steps</h2>
+    <p class="section-sub reveal" style="margin-bottom:40px;">We handle the complexity so you don't have to. One conversation is all it takes.</p>
+    <div class="steps-grid">
+      <div class="step-card reveal">
+        <div class="step-icon">📞</div>
+        <div class="step-title">Call or Message Us</div>
+        <div class="step-desc">Reach us by phone or WhatsApp. Tell us what you need — the whole conversation takes just a few minutes.</div>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-icon">🔍</div>
+        <div class="step-title">We Compare Carriers</div>
+        <div class="step-desc">We shop 20+ top-rated insurance companies to find the best coverage at the most competitive price for your situation.</div>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-icon">✅</div>
+        <div class="step-title">You Choose &amp; Get Covered</div>
+        <div class="step-desc">We walk you through your options, you pick the plan that fits, and in many cases you can be covered that same day.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════
+     STEP 3 & 5: SERVICES
+     Pain-point copy for each service. Every card links to call CTA.
+     ════════════════════════════════════ -->
+<section id="services">
+  <div class="section-label reveal">What We Cover</div>
+  <h2 class="section-title reveal">Insurance for Every Part of Your Life</h2>
+  <!-- STEP 3: Copy addresses real concern — price AND coverage fit -->
+  <p class="section-sub reveal">Whether you're insuring your car, your home, your family, or your business — we find a plan that fits your needs and your budget. Tap any coverage to start your quote.</p>
+  <div class="services-grid">
+    <!-- STEP 5: Service cards are now full CTA links -->
+    <a class="service-card reveal" href="tel:3058242264">
+      <div class="service-icon">🚗</div>
+      <div class="service-name">Auto Insurance</div>
+      <div class="service-desc">Liability, comprehensive &amp; collision. Florida state minimum to full coverage — we find your best rate.</div>
+      <div class="service-cta">Get a Quote →</div>
+    </a>
+    <a class="service-card reveal" href="tel:3058242264">
+      <div class="service-icon">🏍️</div>
+      <div class="service-name">Motorcycle</div>
+      <div class="service-desc">Full coverage for motorcycles, scooters, and powersports vehicles across South Florida.</div>
+      <div class="service-cta">Get a Quote →</div>
+    </a>
+    <a class="service-card reveal" href="tel:3058242264">
+      <div class="service-icon">🏠</div>
+      <div class="service-name">Home Insurance</div>
+      <div class="service-desc">Protect your home against damage, theft, hurricane, and more. Florida-specific coverage options.</div>
+      <div class="service-cta">Get a Quote →</div>
+    </a>
+    <a class="service-card reveal" href="tel:3058242264">
+      <div class="service-icon">❤️</div>
+      <div class="service-name">Life Insurance</div>
+      <div class="service-desc">Term, whole, and universal life plans to protect your family's financial future — whatever happens.</div>
+      <div class="service-cta">Get a Quote →</div>
+    </a>
+    <a class="service-card reveal" href="tel:3058242264">
+      <div class="service-icon">🏢</div>
+      <div class="service-name">General Liability</div>
+      <div class="service-desc">Business liability coverage for contractors, shops, and service businesses operating in South Florida.</div>
+      <div class="service-cta">Get a Quote →</div>
+    </a>
+    <a class="service-card reveal" href="tel:3058242264">
+      <div class="service-icon">🚚</div>
+      <div class="service-name">Commercial Auto</div>
+      <div class="service-desc">Fleet and commercial vehicle coverage for businesses that depend on being on the road every day.</div>
+      <div class="service-cta">Get a Quote →</div>
+    </a>
+    <a class="service-card reveal" href="tel:3058242264">
+      <div class="service-icon">⛵</div>
+      <div class="service-name">Boat &amp; Yacht</div>
+      <div class="service-desc">Marine coverage for boats, yachts, and watercraft of all sizes — from Miami to the Keys and beyond.</div>
+      <div class="service-cta">Get a Quote →</div>
+    </a>
+    <a class="service-card reveal" href="tel:3058242264" style="background:linear-gradient(135deg,rgba(201,162,39,0.1) 0%,rgba(201,162,39,0.04) 100%);border-color:rgba(201,162,39,0.25);">
+      <div class="service-icon">💬</div>
+      <div class="service-name">Not Sure?</div>
+      <div class="service-desc">Call us — we'll listen, explain your options, and find the right coverage for your situation. Zero pressure.</div>
+      <div class="service-cta">Talk to an Agent →</div>
+    </a>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════
+     STEP 2: TESTIMONIALS
+     Social proof is the #1 trust-builder for service businesses.
+     ⚠️ Replace these with real verified client reviews before publishing.
+     ════════════════════════════════════ -->
+<div id="reviews">
+  <div class="inner">
+    <div class="section-label reveal">Client Reviews</div>
+    <h2 class="section-title reveal">What Our Clients Say</h2>
+    <p class="section-sub reveal">Real families and business owners across South Florida who found better coverage through Gold Capital Insurance.</p>
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I was overpaying on my car insurance and didn't even know it. They shopped around and found me a better policy that saved me over $600 a year. The whole thing was done in one phone call — couldn't be easier."</p>
+        <div class="review-author">
+          <div class="review-avatar">C</div>
+          <div>
+            <div class="review-name">Carlos M.</div>
+            <div class="review-location">Miami, FL · Auto Insurance</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Super fácil hablar con ellos en español. Me ayudaron con seguro para mi casa y mi carro juntos y ahorré bastante dinero. Me explicaron todo claramente. Los recomiendo 100% a toda la familia."</p>
+        <div class="review-author">
+          <div class="review-avatar">M</div>
+          <div>
+            <div class="review-name">María R.</div>
+            <div class="review-location">Hialeah, FL · Home + Auto Bundle</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Needed general liability for my contracting business — fast. They got me covered same day. Responsive, knowledgeable, zero runaround. This is the agency you want in your corner when it matters."</p>
+        <div class="review-author">
+          <div class="review-avatar">D</div>
+          <div>
+            <div class="review-name">David T.</div>
+            <div class="review-location">Miami, FL · Business Insurance</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-footer reveal">
+      ⭐ Satisfied client? <a href="https://www.instagram.com/goldcapitalinsurance" target="_blank" rel="noopener">Share your experience on Instagram @goldcapitalinsurance</a>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════
+     STEP 2 & 3: WHY GOLD CAPITAL
+     Independent agent advantage explained with specific numbers
+     ════════════════════════════════════ -->
+<div id="why">
+  <div class="inner">
+    <div class="section-label reveal">Why Gold Capital</div>
+    <h2 class="section-title reveal">We Work for You,<br>Not the Insurance Company</h2>
+    <!-- STEP 3: Explains the independent agent advantage — critical differentiator -->
+    <p class="section-sub reveal">Captive agents can only sell you one company's products. As an independent agency, we're free to compare across 20+ carriers — which almost always means better coverage at a lower price for you.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">🏆</div>
+        <div class="why-text">
+          <span class="why-stat">20+</span>
+          <h3>Top-Rated Carriers</h3>
+          <p>We have access to over 20 A-rated insurance companies. More options means more competition for your business — and better rates for you.</p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">⚡</div>
+        <div class="why-text">
+          <span class="why-stat">Minutes</span>
+          <h3>Fast, Same-Day Quotes</h3>
+          <p>Most quotes are ready in just a few minutes. We can often get you fully covered the same day you call — no waiting, no runaround.</p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🤝</div>
+        <div class="why-text">
+          <span class="why-stat">Local</span>
+          <h3>Real People, Not a 1-800 Number</h3>
+          <p>We're a Miami agency. Talk to someone who lives here, knows Florida's insurance landscape, and is available when you actually need help.</p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">💰</div>
+        <div class="why-text">
+          <span class="why-stat">Free</span>
+          <h3>No Cost to Compare</h3>
+          <p>Getting a quote is completely free. We find discounts, bundles, and savings opportunities that most people would never find shopping alone.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════
+     STEP 3: LANGUAGE & COMMUNITY BAND
+     Bilingual positioning is a massive differentiator in Miami market
+     ════════════════════════════════════ -->
+<div class="lang-band">
+  <div class="lang-flags" aria-hidden="true">🇺🇸 🇨🇺 🇨🇴 🇲🇽</div>
+  <h2>Serving All of South Florida</h2>
+  <p>We proudly serve Miami's diverse community in <strong>English</strong> and <strong>Español</strong>. Call or WhatsApp us in the language you're most comfortable with — you'll always speak to a real person who understands you.</p>
+</div>
+
+<!-- ════════════════════════════════════
+     STEP 4: FAQ SECTION
+     Pre-empts the most common objections before they stop someone from calling
+     ════════════════════════════════════ -->
+<div id="faq">
+  <div class="inner">
+    <div class="section-label reveal">Common Questions</div>
+    <h2 class="section-title reveal">You've Got Questions.<br>We've Got Answers.</h2>
+    <p class="section-sub reveal" style="margin-bottom:32px;">Still not sure? Just call us at <a href="tel:3058242264" style="color:var(--gold);text-decoration:none;font-weight:600;">(305) 824-2264</a> — we're happy to talk through anything.</p>
+    <div class="faq-list">
+
+      <details class="faq-item reveal">
+        <summary class="faq-question">Will I get a better rate through Gold Capital than going direct to an insurer?</summary>
+        <div class="faq-answer">Almost always, yes. Going direct to a single company means you only see that one company's rates. As an independent agency, we compare 20+ carriers simultaneously — so we can find pricing that a single-company agent simply can't offer. We do the shopping; you get the savings.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary class="faq-question">How long does it take to get a quote?</summary>
+        <div class="faq-answer">Most quotes are ready in just a few minutes over the phone. We'll ask a few quick questions, compare options across our carriers, and come back with competitive rates right away. In many cases, you can be fully covered the same day you call.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary class="faq-question">Do I need to come into the office?</summary>
+        <div class="faq-answer">Not at all — we handle most everything by phone or WhatsApp. You can call, we'll take care of it. That said, you're always welcome to visit us in person at 6489 SW 8th St, Miami, FL if you prefer a face-to-face conversation.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary class="faq-question">Do you work with high-risk drivers or SR-22 situations?</summary>
+        <div class="faq-answer">Yes. We work with carriers that specialize in non-standard and high-risk auto insurance, including SR-22 filings. Don't assume you won't qualify for decent coverage — call us and let us find your best available options.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary class="faq-question">Can I bundle multiple policies and save money?</summary>
+        <div class="faq-answer">Absolutely. Bundling auto and home, multiple vehicles, or home and life insurance often results in significant discounts. We'll identify every bundle opportunity available to you and make sure you're getting the best combined rate — across all your policies.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary class="faq-question">Do you cover businesses as well as individuals?</summary>
+        <div class="faq-answer">Yes — we cover general liability, commercial auto, fleet insurance, and more for South Florida businesses of all sizes. Whether you're a solo contractor, a small shop, or running a larger operation, we can find the right commercial coverage to keep you protected.</div>
+      </details>
+
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════
+     STEP 5 & 6: CONTACT SECTION
+     Multiple contact paths + final urgency CTA
+     ════════════════════════════════════ -->
+<div id="contact">
+  <div class="inner">
+    <div class="section-label reveal">Get in Touch</div>
+    <h2 class="section-title reveal">Ready to Get Covered?</h2>
+    <p class="section-sub reveal">Call, WhatsApp, visit our Miami office, or find us on Instagram. We're here and ready to help you get the best rate possible.</p>
+
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <div class="contact-card-label">Main Line</div>
+        <div class="contact-card-value"><a href="tel:3058242264">(305) 824-2264</a></div>
+        <div class="contact-card-sub">Mon–Sat · English &amp; Español</div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card-label">Secondary Line</div>
+        <div class="contact-card-value"><a href="tel:3057284771">(305) 728-4771</a></div>
+        <div class="contact-card-sub">Alternate contact number</div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card-label">Office Address</div>
+        <div class="contact-card-value" style="font-size:15px;">6489 SW 8th St<br>Miami, Florida 33144</div>
+        <div class="contact-card-sub">
+          <a href="https://maps.google.com/?q=6489+SW+8th+St+Miami+FL+33144" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Get Directions →</a>
+        </div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card-label">WhatsApp &amp; Instagram</div>
+        <div class="contact-card-value" style="font-size:15px;">@goldcapitalinsurance</div>
+        <div class="contact-card-sub">
+          <a href="https://wa.me/13057284771" target="_blank" rel="noopener" style="color:var(--green);text-decoration:none;margin-right:12px;">WhatsApp →</a>
+          <a href="https://www.instagram.com/goldcapitalinsurance" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Instagram →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 1 & 6: Final CTA — urgency framing with zero-pressure safety net -->
+    <div class="cta-block reveal">
+      <h2>Stop Overpaying for Insurance</h2>
+      <p>One conversation is all it takes. We'll compare top carriers and bring you the best rate available — no obligation, no pressure, just honest advice and real savings.</p>
+      <div class="cta-phones">
+        <a class="cta-phone" href="tel:3058242264">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.79a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.22 6.22l1.27-.55a2 2 0 012.11.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (305) 824-2264
+        </a>
+        <a class="cta-phone-alt" href="tel:3057284771">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.79a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.22 6.22l1.27-.55a2 2 0 012.11.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (305) 728-4771
+        </a>
+        <a class="cta-wa" href="https://wa.me/13057284771" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════
+     FOOTER — Local SEO keywords + updated 2026
+     ════════════════════════════════════ -->
+<footer>
+  <a class="footer-logo" href="#top" aria-label="Back to top">
+    <div class="logo-mark" style="width:32px;height:32px;font-size:12px;">GC</div>
+    <div class="nav-brand">
+      <span class="nav-brand-name">Gold Capital Insurance</span>
+      <span class="nav-brand-sub">Miami, FL · Licensed Independent Agency</span>
+    </div>
+  </a>
+  <div class="footer-links">
+    <a href="#services">Services</a>
+    <a href="#how">How It Works</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#why">Why Us</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="https://www.instagram.com/goldcapitalinsurance" target="_blank" rel="noopener">Instagram</a>
+    <a href="tel:3058242264">(305) 824-2264</a>
+  </div>
+  <!-- STEP 6: Local SEO keywords in footer -->
+  <div class="footer-copy">
+    &copy; 2026 Gold Capital Insurance &middot; 6489 SW 8th St, Miami, FL 33144<br>
+    <a href="https://goldcapitalinsurance.com">goldcapitalinsurance.com</a> &middot; Licensed Insurance Agency in Florida<br>
+    Serving Miami, Hialeah, Coral Gables, Doral, Kendall, Westchester &amp; all of South Florida<br>
+    Auto Insurance Miami &middot; Home Insurance Miami &middot; Business Insurance Miami
+  </div>
+</footer>
+
+<script>
+// ── Scroll reveal
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      revealObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+// ── Mobile sticky bar: slides in after scrolling past hero
+const hero = document.querySelector('.hero');
+const stickyBar = document.getElementById('mobileStickyBar');
+if (hero && stickyBar) {
+  const heroObs = new IntersectionObserver(([entry]) => {
+    const show = !entry.isIntersecting;
+    stickyBar.classList.toggle('visible', show);
+    stickyBar.setAttribute('aria-hidden', String(!show));
+  }, { threshold: 0.1 });
+  heroObs.observe(hero);
+}
+</script>
+</body>
+</html>
